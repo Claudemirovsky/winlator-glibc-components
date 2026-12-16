@@ -25,9 +25,9 @@
     },
     {
         "type": "DXVK",
-        "verName": "3.2.1-2026_12_08-83247ae",
+        "verName": "null-2026_12_16-882df46",
         "verCode": 1,
-        "remoteUrl": "https://raw.githubusercontent.com/Claudemirovsky/winlator-glibc-components/components/dxvk/dxvk-3.2.1-2026_12_08-83247ae.wcp"
+        "remoteUrl": "https://raw.githubusercontent.com/Claudemirovsky/winlator-glibc-components/components/dxvk/dxvk-null-2026_12_16-882df46.wcp"
     },
     {
         "type": "DXVK",
