@@ -25,9 +25,9 @@
     },
     {
         "type": "WOWBox64",
-        "verName": "0.4.5-2026_12_20-e0de264bf",
+        "verName": "0.4.5-2026_12_27-e27380364",
         "verCode": 1,
-        "remoteUrl": "https://raw.githubusercontent.com/Claudemirovsky/winlator-glibc-components/components/wowbox64/wowbox64-0.4.5-2026_12_20-e0de264bf.wcp"
+        "remoteUrl": "https://raw.githubusercontent.com/Claudemirovsky/winlator-glibc-components/components/wowbox64/wowbox64-0.4.5-2026_12_27-e27380364.wcp"
     },
     {
         "type": "VKD3D",
@@ -61,12 +61,6 @@
     },
     {
         "type": "Box64",
-        "verName": "0.4.5-2026_12_20-e0de264bf",
-        "verCode": 1,
-        "remoteUrl": "https://raw.githubusercontent.com/Claudemirovsky/winlator-glibc-components/components/box64/box64-0.4.5-2026_12_20-e0de264bf.wcp"
-    },
-    {
-        "type": "Box64",
         "verName": "0.3.1",
         "verCode": 1,
         "remoteUrl": "https://raw.githubusercontent.com/Claudemirovsky/winlator-glibc-components/components/box64/box64-0.3.1.wcp"
@@ -82,6 +76,12 @@
         "verName": "0.4.0",
         "verCode": 1,
         "remoteUrl": "https://raw.githubusercontent.com/Claudemirovsky/winlator-glibc-components/components/box64/box64-0.4.0.wcp"
+    },
+    {
+        "type": "Box64",
+        "verName": "0.4.5-2026_12_27-e27380364",
+        "verCode": 1,
+        "remoteUrl": "https://raw.githubusercontent.com/Claudemirovsky/winlator-glibc-components/components/box64/box64-0.4.5-2026_12_27-e27380364.wcp"
     },
     {
         "type": "DXVK",
